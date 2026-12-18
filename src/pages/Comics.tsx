@@ -6,12 +6,12 @@ export default function Comics() {
     {
       title: "Dal-IL - English Issue 000",
       file: "/docs/Dal-IL - english issue 000.pdf",
-      description: "Explore the first issue of the Dal-IL comic series in English."
+      description: "The prologue issue (Issue 0) of the Dal-IL comic series, in English."
     },
     {
       title: "دال-ال ٢٩٤٨ - العدد ٠٠ (عربي)",
       file: "/docs/Dal-IL - arabic issue 000.pdf",
-      description: "العدد الأول من سلسلة دال-ال باللغة العربية."
+      description: "العدد التمهيدي (العدد صفر) من سلسلة دال-ال باللغة العربية."
     },
     {
       title: "Not Numbers",
