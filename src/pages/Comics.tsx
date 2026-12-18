@@ -9,6 +9,11 @@ export default function Comics() {
       description: "Explore the first issue of the Dal-IL comic series in English."
     },
     {
+      title: "دال-ال ٢٩٤٨ - العدد ٠٠ (عربي)",
+      file: "/docs/Dal-IL - arabic issue 000.pdf",
+      description: "العدد الأول من سلسلة دال-ال باللغة العربية."
+    },
+    {
       title: "Not Numbers",
       file: "/docs/not numbers - .pdf",
       description: "A graphic narrative exploring stories beyond statistics."
